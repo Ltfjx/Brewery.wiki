@@ -1,7 +1,7 @@
 这些是本插件自带的默认配方。  
 所有配方都能在配置文件中修改，增删，或使其更难。
 
-Some recipes are more difficult to master, others rather easy. Thats also why some of the recipes here are kept a bit more vague.  
+有些配方难以精通，有些很简单。这就是此处部分配方写的很模糊的原因。
 
 ***
 
