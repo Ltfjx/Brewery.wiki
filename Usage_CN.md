@@ -63,11 +63,6 @@
 ------
 
 
-Open the Barrel by clicking on it.
-
-------
-
-
 右击桶就能打开界面。
 
 * 把饮品放进桶里就能贮存。
