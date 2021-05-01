@@ -20,20 +20,20 @@ Feiere die größten Feste, die du dir nur vorstellen kannst und sorge dafür, d
 
 ### Weitere Informationen
 
-* [**Installation**](Installation)  
+* [**Installation**](Installation_DE)  
 Die Schritte die zur Installation nötig sind
 
-* [**Benutzung**](Benutzung)  
+* [**Benutzung**](Usage_DE)  
 Brauen, Destillieren, Reifung und Trinken von Getränken
 
-* [**Rezepte**](Rezepte)  
+* [**Rezepte**](Recipes_DE)  
 Rezepte die in Brewery enthalten sind
 
-* [**Konfiguration**](Konfiguration)  
+* [**Konfiguration**](Configuration_DE)  
 Die Einstellungen/Rezepte die in der Config.yml gefunden werden
 
-* [**Befehle**](Befehle)  
+* [**Befehle**](Commands_DE)  
 Befehle für Brewery
 
-* [**Permissions**](Permissions)  
+* [**Permissions**](Permissions_DE)  
 Rechte für Brewery

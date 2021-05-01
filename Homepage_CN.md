@@ -1,38 +1,35 @@
-**Brewery is a Bukkit-Plugin for brewing of alcoholic Potions.**
+**Brewery是一个可以让你制作含酒精饮品的Bukkit插件**。
 
-The somewhat difficult brewing process rewards you with a diversity of Potions, which, through their effects, create a drunkeness that has never existed in Minecraft before.
+有些困难的酿造过程可以让你制造出各种各样的饮品，它们有着你从未见过的不同效果，甚至能让你喝醉。在你的Minecraft服务器里，通过发酵、蒸馏、贮存，学习酿酒的艺术。你可以体验到从纯净水和小麦，在艰难的努力后酿造出一杯冰爽啤酒的过程。蒸馏高耐酒精性的酒，在橡木桶里贮存，使其风味独特。一起来庆祝你不敢想的超大宴会，让酒馆里充满音乐与欢笑，让酒鬼们在街头混战吧。
 
-Learn the art of brewing through fermenting, distilling and barrel aging on your Minecraft server. Experience how, from spring water and wheat, through hard work, a cool beer is created. Distill high-proof liquor, which gets that unique taste after some aging in oak barrels.
-Celebrate the biggest feasts you can imagine and always keep the cheerful athmosphere. Fill the taverns with laughter and loud music, while the drunkards scuffle on the streets.
+### 特色
 
-### Features
+* 酿造能让你喝醉的酒精饮料
+* 醉酒会影响玩家正常行走，聊天等行为
+* 喝了一夜酒后在设置好的家中醒来
+* 低质量的酿造饮料会有如宿醉一类的弊端
+* 体验发酵、蒸馏、贮存等多样的酿酒过程
+* 不断完善酒的质量，做出完美的饮品
+* 掌握最困难的饮品制作
+* 制作自己的食谱，包括配料、特征、制作方式等
+* 设置醉酒对玩家行为的影响
 
-* Brew alcoholic Drinks, that actually can make you drunk
-* Drunk people will stagger, the chat is influenced, effects and more
-* Wake up at /home after a long night of drinking
-* Lower quality brewed drinks have downsides like hangover
-* Process of brewing with different steps like fermenting, distilling, aging
-* Refine the quality, until the Drinks are perfect
-* Master the brewing of even the most difficult Drinks
-* Create your own Recipes including ingredients, properties and creation process
-* Configurable influence on the chat
+### 更多信息
 
-### More Information
+* [**安装**](Installation_CN)  
+安装Brewery插件的步骤
 
-* [**Installation**](InstallationEN)  
-Steps needed for the Installation
+* [**基本玩法**](Usage_CN)  
+发酵、蒸馏、贮存、饮用的过程
 
-* [**Usage**](Usage)  
-Brewing, Distilling, Aging and Drinking of Potions
+* [**合成配方**](Recipes_CN)  
+饮品的制作配方
 
-* [**Recipes**](Recipes)  
-Recipes that are included in Brewery
+* [**配置文件**](Configuration_CN)  
+config.yml中的配置项与自定义配方
 
-* [**Configuration**](Configuration)  
-The Settings and Recipes that can be found in the config.yml
+* [**指令**](Commands_CN)  
+插件的指令
 
-* [**Commands**](Commands)  
-Commands for Brewery
-
-* [**Permissions**](PermissionsEN)  
-Permissions for Brewery
+* [**权限**](Permissions_CN)  
+插件的权限

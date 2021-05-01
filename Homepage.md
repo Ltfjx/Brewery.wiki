@@ -19,7 +19,7 @@ Celebrate the biggest feasts you can imagine and always keep the cheerful athmos
 
 ### More Information
 
-* [**Installation**](InstallationEN)  
+* [**Installation**](Installation)  
 Steps needed for the Installation
 
 * [**Usage**](Usage)  
@@ -34,5 +34,5 @@ The Settings and Recipes that can be found in the config.yml
 * [**Commands**](Commands)  
 Commands for Brewery
 
-* [**Permissions**](PermissionsEN)  
+* [**Permissions**](Permissions)  
 Permissions for Brewery
