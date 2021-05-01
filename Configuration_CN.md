@@ -8,7 +8,7 @@ config.yml里包含了：
 
 配置文件可以随意修改。服务器重启或使用重载指令后即可生效。
 
-All parts of the config are commented. The comments contain descriptions and samples.
+配置文件的所有部分均添加了注释，包括描述和样例。
 
 已经存在的食谱，替换词和设置也可以作为创造你自己的配方的模板。
 #
