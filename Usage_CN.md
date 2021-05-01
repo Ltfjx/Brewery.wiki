@@ -123,7 +123,7 @@
 * 密封的饮品不能继续贮存或进一步加工，也不能显示详细信息
 
 ![Brew Sealing Table recipe](https://zebradrive.de/index.php/s/aJXpWPjZAWnAvVE/download)  
-_仅在1.14以上版本可用。对于低版本，请使用/brew seal。_
+_仅在1.14及以上版本可用。对于低版本，请使用/brew seal。_
 
 ### 醒酒
 
