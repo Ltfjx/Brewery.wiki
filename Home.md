@@ -2,7 +2,7 @@
 
 ## **Choose a Language:**
 
-## [   [**English**](wiki/English/Homepage)   ] [   [**Deutsch**](wiki/Deutsch/Hauptseite)   ]
+## [   [**English**](wiki/Homepage)   ] [   [**Deutsch**](wiki/Hauptseite)   ]
 
 ***
 
