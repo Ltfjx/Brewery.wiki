@@ -1,57 +1,58 @@
-Permission Groups are written in **Bold**, permissions below them are included in the Group.
+权限组使用**粗体**高亮，下面的所有权限都包括在这个权限组里
 
-The Group `brewery.user` is the default Group and given to all Players. Included Permissions, or the whole group, can be revoked. Depending on the permission plugin this is possible by:
-* Setting the permission to false: `brewery.createbarrel.big: false`
-* Using the prefix '**-**' : `-brewery.createbarrel.big`
+`brewery.user` 是所有玩家的默认组。权限组包含的权限或整个权限组可以被撤销。根据权限插件，可以通过以下方式实现：
 
-| Permission | Description | Info |
+* 把权限设置为false： `brewery.createbarrel.big: false`
+* 使用前缀“-” ：`-brewery.createbarrel.big`
+
+| 权限 | 描述 | 信息 |
 |-------------|-------------|-----|
-| **brewery.user** | **Access to everything needed for brewing** | **Default Group**
-| brewery.cmd.unlabel | Remove Parts of the Potionlabel | _cmd:_ `UnLabel` |
-| brewery.createbarrel | Allow to create all types of Barrels |
-| brewery.createbarrel.small | Allow to create small Barrels |
-| brewery.createbarrel.big | Allow to create big Barrels |
-| brewery.openbarrel | Allow to open all types of Barrels |
-| brewery.openbarrel.small | Allow to open small Barrels |
-| brewery.openbarrel.big | Allow to open big Barrels |
-| brewery.openbarrel.mc | Allow to open Minecraft Barrels |
-| brewery.cauldron.time | View the current Cooking time of a cauldron with a watch |
-| brewery.cauldron.insert | Add Ingredients to the Cauldron |
-| brewery.cauldron.fill | Fill a Bottle from a Cauldron with a brewery brew |
+| **brewery.user** | **正常酿酒所需的全部权限** | **默认组**
+| brewery.cmd.unlabel | 移除药水信息 | _指令:_ `UnLabel` |
+| brewery.createbarrel | 允许建造所有类型的桶 |
+| brewery.createbarrel.small | 允许建造小桶 |
+| brewery.createbarrel.big | 允许建造大桶 |
+| brewery.openbarrel | 允许打开所有类型的桶 |
+| brewery.openbarrel.small | 允许打开小桶 |
+| brewery.openbarrel.big | 允许打开大桶 |
+| brewery.openbarrel.mc | 允许打开原版桶 |
+| brewery.cauldron.time | 用钟右击炼药锅查看当前发酵时间 |
+| brewery.cauldron.insert | 在炼药锅中加入原料 |
+| brewery.cauldron.fill | 用玻璃瓶从炼药锅中取出饮品 |
 |  |  |
 |  |  |
 |  |  |
-| **brewery.mod** | **Allow to maintain Wakeup Points and to login even if overdrunken** | **_Allows teleports to Wakeup-points!_** |
+| **brewery.mod** | **允许设置苏醒点，并在醉酒时也能登录游戏** | **_允许传送到苏醒点！_** |
 | _Everything from brewery.user_ |
-| brewery.cmd.wakeup | Set, Check and Remove Wakeup Points | _cmd:_ `Wakeup *`
-| brewery.bypass.logindeny | Can always login, even with extreme drunkeness |
+| brewery.cmd.wakeup | 设置，检查和移除苏醒点 | _指令:_ `Wakeup *`
+| brewery.bypass.logindeny | 总是能登录游戏，即便处于醉酒状态 |
 |  |  |
 |  |  |
 |  |  |
-| **brewery.admin** | **Gives access to Every Command and most bypasses** | **Default for OP** |
+| **brewery.admin** | **给予所有指令的权限** | **OP默认权限组** |
 | _Everything from brewery.user_ |  |
 | _Everything from brewery.mod_ |  |
-| brewery.cmd.seal | Open the Brew Sealer by command | _cmd:_ `seal` |
-| brewery.cmd.info | Information about your own drunkeness | _cmd:_ `Info`
-| brewery.cmd.infoOther | Information about the drunkeness of [Player] | _cmd:_ `Info [Player]`
-| brewery.cmd.player | Set Player-values | _cmd:_ `[Player] *`
-| brewery.cmd.wakeup | Set, check and remove wakeup points | cmd: `Wakeup *`
-| brewery.cmd.copy | Copy Potions | _cmd:_ `Copy`
-| brewery.cmd.delete | Delete Potions | _cmd:_ `Delete`
-| brewery.cmd.create | Create Brews by command | _cmd:_ `Create`
-| brewery.cmd.drink | Simulate drinking a recipe by command | _cmd:_ `Drink`
-| brewery.cmd.drinkOther | Simulate other Players drinking a recipe by command | _cmd:_ `Drink`
-| brewery.cmd.puke | Makes you Puke by command | _cmd:_ `Puke`
-| brewery.cmd.pukeOther | Makes other players Puke by command | _cmd:_ `Puke`
-| brewery.cmd.persist | Make Brew persistent | _cmd:_ `Persist`
-| brewery.cmd.static | Make Brew static | _cmd:_ `Static`
-| brewery.cmd.reload | Reload config | _cmd:_ `Reload`
+| brewery.cmd.seal | 使用指令打开密封桌 | _指令:_ `seal` |
+| brewery.cmd.info | 查看自己的醉酒值 | _指令:_ `Info`
+| brewery.cmd.infoOther | 查看别人的醉酒值 | 指令:_ `Info [Player]`
+| brewery.cmd.player | 设置玩家参数 | _指令:_ `[Player] *`
+| brewery.cmd.wakeup | 设置，检查或移除苏醒点 | 指令: `Wakeup *`
+| brewery.cmd.copy | 复制饮品 | _指令:_ `Copy`
+| brewery.cmd.delete | 删除饮品信息 | _指令:_ `Delete`
+| brewery.cmd.create | 用指令创建饮品 | 指令:_ `Create`
+| brewery.cmd.drink | 模拟喝下饮品 | _指令:_ `Drink`
+| brewery.cmd.drinkOther | 在其他玩家身上模拟喝下饮品 | _指令:_ `Drink`
+| brewery.cmd.puke | 用指令模拟呕吐 | 指令:_ `Puke`
+| brewery.cmd.pukeOther | 在其他玩家身上模拟呕吐 | _指令:_ `Puke`
+| brewery.cmd.persist | 使饮品持久 | _指令:_ `Persist`
+| brewery.cmd.static | 锁定饮品 | 指令:_ `Static`
+| brewery.cmd.reload | 重载配置文件 | _指令:_ `Reload`
 |  |  |
 |  |  |
 |  |  |
-| **brewery.*** | **Gives Access to every Permission, including bypasses and overrides** | |
+| **brewery.*** | **给与全部权限，绕过配置文件** | |
 | _Everything from brewery.user_ |  |
 | _Everything from brewery.mod_ |  |
 | _Everything from brewery.admin_ |  |
-| brewery.bypass.overdrink | Will despite config-setting not be kicked on overdrink
-| brewery.bypass.teleport | Will despite config-setting not be teleported on login
+| brewery.bypass.overdrink | 忽略配置文件，过度饮酒也不会被踢出
+| brewery.bypass.teleport | 武略配置文件，过度饮酒后进入游戏也不会被传送到位置地点
