@@ -1,57 +1,57 @@
-Permission-Gruppen steht in **Bold** geschrieben, darunter liegende Permissions sind in der Gruppe enthalten.
+Permission Groups are written in **Bold**, permissions below them are included in the Group.
 
-Die Gruppe `brewery.user` ist die Standard Gruppe und wird an alle Spieler vergeben. Einzelne Permissions können entzogen werden. Abhängig vom Permission Plugin ist dies möglich durch:
-* Setzen der Permission auf false: `brewery.createbarrel.big: false`
-* Oder durch den prefix '**-**' : `-brewery.createbarrel.big`
+The Group `brewery.user` is the default Group and given to all Players. Included Permissions, or the whole group, can be revoked. Depending on the permission plugin this is possible by:
+* Setting the permission to false: `brewery.createbarrel.big: false`
+* Using the prefix '**-**' : `-brewery.createbarrel.big`
 
-| Permission | Beschreibung | Info |
+| Permission | Description | Info |
 |-------------|-------------|-----|
-| **brewery.user** | **Zugriff auf alles nötige um Tränke zu brauen** | **Standardgruppe**
-| brewery.cmd.unlabel | Teile der Trankbeschriftung verstecken | _cmd:_ `UnLabel` |
-| brewery.createbarrel | Erstellen von allen Arten von Fässern |
-| brewery.createbarrel.small | Erstellen von kleinen Fässern |
-| brewery.createbarrel.big | Erstellen von großen Fässern |
-| brewery.openbarrel | Öffnen von allen Arten von Fässern |
-| brewery.openbarrel.small | Öffnen von kleinen Fässern |
-| brewery.openbarrel.big | Öffnen von großen Fässern |
-| brewery.openbarrel.mc | Öffnen von Minecraft Fässern |
-| brewery.cauldron.time | Gährzeit des Bottichs mit einer Uhr ablesen |
-| brewery.cauldron.insert | Zutaten in einen Bottich geben |
-| brewery.cauldron.fill | Flaschen mit Brewery Sud vom Bottich abfüllen |
+| **brewery.user** | **Access to everything needed for brewing** | **Default Group**
+| brewery.cmd.unlabel | Remove Parts of the Potionlabel | _cmd:_ `UnLabel` |
+| brewery.createbarrel | Allow to create all types of Barrels |
+| brewery.createbarrel.small | Allow to create small Barrels |
+| brewery.createbarrel.big | Allow to create big Barrels |
+| brewery.openbarrel | Allow to open all types of Barrels |
+| brewery.openbarrel.small | Allow to open small Barrels |
+| brewery.openbarrel.big | Allow to open big Barrels |
+| brewery.openbarrel.mc | Allow to open Minecraft Barrels |
+| brewery.cauldron.time | View the current Cooking time of a cauldron with a watch |
+| brewery.cauldron.insert | Add Ingredients to the Cauldron |
+| brewery.cauldron.fill | Fill a Bottle from a Cauldron with a brewery brew |
 |  |  |
 |  |  |
 |  |  |
-| **brewery.mod** | **Das Setzen und überprüfen von Aufwachpunkten,  sowie einloggen auch bei stärkster Trunkenheit** | **_Erlaubt Teleports zu Aufwachpunkten!_** |
-| _Alles aus brewery.user_ |
-| brewery.cmd.wakeup | Setzen, Überprüfen und Entfernen von Aufwachpunkten | _cmd:_ `Wakeup *`
-| brewery.bypass.logindeny | Kann sich auch bei stärkster Trunkenheit einloggen |
+| **brewery.mod** | **Allow to maintain Wakeup Points and to login even if overdrunken** | **_Allows teleports to Wakeup-points!_** |
+| _Everything from brewery.user_ |
+| brewery.cmd.wakeup | Set, Check and Remove Wakeup Points | _cmd:_ `Wakeup *`
+| brewery.bypass.logindeny | Can always login, even with extreme drunkeness |
 |  |  |
 |  |  |
 |  |  |
-| **brewery.admin** | **Zugriff auf jeden Befehl und den meisten Umgehungen** | **Standard für OP** |
-| _Alles aus brewery.user_ |  |
-| _Alles aus brewery.mod_ |  |
-| brewery.cmd.seal | Den Trankversiegler per Command öffnen | _cmd:_ `Seal` |
-| brewery.cmd.info | Informationen über die eigene Trunkenheit | _cmd:_ `Info`
-| brewery.cmd.infoOther | Informationen über Trunkenheit von [Spieler] | _cmd:_ `Info [Spieler]`
-| brewery.cmd.player | Setzen der Spielerwerte | _cmd:_ `[Spieler] *`
-| brewery.cmd.wakeup | Setzen, Überprüfen und Entfernen von Aufwachpunkten | cmd: `Wakeup *`
-| brewery.cmd.copy | Kopieren von Tränken per Command | _cmd:_ `Copy`
-| brewery.cmd.delete | Entfernen von Tränken per Command | _cmd:_ `Delete`
-| brewery.cmd.create | Erstellen von Tränken per Command | _cmd:_ `Create`
-| brewery.cmd.drink | Simuliert trinken eines Rezeptes per Command | _cmd:_ `Drink`
-| brewery.cmd.drinkOther | Lässt andere Spieler ein Rezept per Command trinken | _cmd:_ `Drink`
-| brewery.cmd.puke | Bringt dich zum erbrechen per Command | _cmd:_ `Puke`
-| brewery.cmd.pukeOther | Bringt andere Spieler zum erbrechen per Command | _cmd:_ `Puke`
-| brewery.cmd.persist | Trank persistent machen | _cmd:_ `Persist`
-| brewery.cmd.static | Trank unveränderlich machen | _cmd:_ `Static`
-| brewery.cmd.reload | Config neuladen | _cmd:_ `Reload`
+| **brewery.admin** | **Gives access to Every Command and most bypasses** | **Default for OP** |
+| _Everything from brewery.user_ |  |
+| _Everything from brewery.mod_ |  |
+| brewery.cmd.seal | Open the Brew Sealer by command | _cmd:_ `seal` |
+| brewery.cmd.info | Information about your own drunkeness | _cmd:_ `Info`
+| brewery.cmd.infoOther | Information about the drunkeness of [Player] | _cmd:_ `Info [Player]`
+| brewery.cmd.player | Set Player-values | _cmd:_ `[Player] *`
+| brewery.cmd.wakeup | Set, check and remove wakeup points | cmd: `Wakeup *`
+| brewery.cmd.copy | Copy Potions | _cmd:_ `Copy`
+| brewery.cmd.delete | Delete Potions | _cmd:_ `Delete`
+| brewery.cmd.create | Create Brews by command | _cmd:_ `Create`
+| brewery.cmd.drink | Simulate drinking a recipe by command | _cmd:_ `Drink`
+| brewery.cmd.drinkOther | Simulate other Players drinking a recipe by command | _cmd:_ `Drink`
+| brewery.cmd.puke | Makes you Puke by command | _cmd:_ `Puke`
+| brewery.cmd.pukeOther | Makes other players Puke by command | _cmd:_ `Puke`
+| brewery.cmd.persist | Make Brew persistent | _cmd:_ `Persist`
+| brewery.cmd.static | Make Brew static | _cmd:_ `Static`
+| brewery.cmd.reload | Reload config | _cmd:_ `Reload`
 |  |  |
 |  |  |
 |  |  |
-| **brewery.*** | **Zugriff auf alle Rechte, inkl. Umgehungen und Überschreibungen** | |
-| _Alles aus brewery.user_ |  |
-| _Alles aus brewery.mod_ |  |
-| _Alles aus brewery.admin_ |  |
-| brewery.bypass.overdrink | Wird trotz Config-Einstellung beim Übertrinken nicht gekickt
-| brewery.bypass.teleport | Wird trotz Config-Einstellung beim Login nicht teleportiert
+| **brewery.*** | **Gives Access to every Permission, including bypasses and overrides** | |
+| _Everything from brewery.user_ |  |
+| _Everything from brewery.mod_ |  |
+| _Everything from brewery.admin_ |  |
+| brewery.bypass.overdrink | Will despite config-setting not be kicked on overdrink
+| brewery.bypass.teleport | Will despite config-setting not be teleported on login

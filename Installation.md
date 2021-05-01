@@ -1,16 +1,16 @@
-* Brewery.jar in den Plugins-Ordner kopieren
-* Optional Permissions festlegen
-* Server starten
-* Optional Aufwachpunkte festlegen
-* **Wichtig** Die generierte config.yml mit der deutschen config ersetzen! Die config aus configs/de/ nehmen und die alte ersetzen.
+* Copy Brewery.jar into the plugins-folder
+* Optional: Set Permissions
+* Start the Server
+* Optional: Set Wakeup Points
+* **Important**: for other languages: replace the config.yml in your Brewery folder with the right config for your language!
 
 ### Data.yml
 
-Die data.yml beinhaltet alle gespeicherten Daten des Plugins und sollte nicht gelöscht oder verändert werden.
+The data.yml contains all saved files of the Plugin and should not be deleted or edited.
 
-Beim ersten Serverstart wird eine Fehlermeldung darauf hinweisen, dass keine data.yml gefunden wurde. Diese Meldung kann ignoriert werden, da noch keine vorhanden ist und eine neue erstellt wird.
+On the first serverstart a errormessage should appear that no data.yml was found. That message can be ignored, as no data.yml exists and a new one will be created.
 
 ### Update
-Auch für ältere Server Versionen sollte die neuste kompatible Brewery version genutzt werden.
+Even on older Server versions, the newest compatible Brewery version should be used.
 
-Beim installieren von einem Update wird die config automatisch auch geupdatet um alle neuen Sachen zu enthalten. Dabei gehen keine Daten verloren.
+When updating the plugin, the config will automatically be updated too, so it contains all the new features. No settings will be lost. Updating the config is done in a sophisticated way.
