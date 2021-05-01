@@ -1,30 +1,30 @@
-These are the default recipes, included in Brewery.  
-These can and should be changed in the config, or new ones added, to make it harder to brew certain drinks.
+这些是本插件自带的默认配方。  
+所有配方都能在配置文件中修改，增删，或使其更难。
 
 Some recipes are more difficult to master, others rather easy. Thats also why some of the recipes here are kept a bit more vague.  
 
 ***
 
 
-| Recipe       | Ingredients                | Boiling Time | Distilling | Ageing/Wood | Alc | Effects |
+| 配方    | 原料                | 发酵时间 | 需要蒸馏 | 需要贮存年数/木材类型 | 酒精强度 | 效果 |
 |-------------|-------------|-----|-----|-----|-----|---|
-| Beer         | 6 Wheat                    | 8 Minutes       | No  | 3 Years<br>Any         | I    |    |
-| Wheatbeer    | 3 Wheat                    | 8 Minutes       | No  | 2 Years<br>Birch       | I    |    |
-| Darkbeer     | 6 Wheat                    | 8 Minutes       | No  | 3 times Beer<br>Dark Oak | I'   |    |
-| Red Wine     | 5 Sweet Berries            | 5 Minutes       | No  | Very Long<br>Any       | I'   |    |
-| Mead         | 6 Sugar Cane               | 3 Minutes       | No  | 4 Years<br>Oak         | I'   |    |
-| Apple Mead   | 6 Sugar Cane<br>Apple      | Similar to Mead | No  | 4 Years<br>Oak         | II   | +  |
-| Apple Cider  | Lots of Apple              | 7/8 Minutes     | No  | 3 Years<br>Any         | I'   |    |
-| Apple Liquor | Lots of Apple              | Long            | Yes | 6 Years<br>Acacia      | II'  |    |
-| Whiskey      | Wheat                      | 1 min. per Wheat | Yes | Very Long<br>darker   | III' |    |
-| Rum          | Lots of Sugar Cane         | Short           | Yes | Long<br>Oak            | IIII | +  |
-| Vodka        | A Sixth of a Stack Potatoes | Long           | Yes | No                     | III  | -  |
-| Mushroom Vodka | Potatoes, Mushrooms      | Very Long       | Yes | No                     | II' | +- |
-| Gin          | 9 Wheat<br>Some blue -flowers<br>Apple | Short | Yes | No                    | III  |    |
-| Tequila      | Some Cactus                | Long            | Yes | Long<br>Birch          | III  |    |
-| Absinthe     | Lots of Grass              | Short           | Yes | No                   | IIIII' | -  |
-| Green Absinthe | Lots of Grass<br>Another Greenish thing | Normal | Yes | No             | IIIIII | +- |
-| Potato Soup  | 5 Potatoes<br>Some Grass   | Short           | No  | No                     |      | +  |
-| Coffee       | Lots of Cocoa Beans<br>2 Milk Buckets | Short | No | No                     |      | ++ |
-| Eggnog      | 5 Eggs<br>A little sugar<br>1 Milk Bucket | Short | No | Short<br>Any          | I'   |    |
+| 啤酒                   | 6 小麦                  | 8 分钟     | 否  | 3 年<br>任意         | I    |    |
+| 麦啤  | 3 小麦                  | 8 分钟     | 否  | 2 年<br>白桦木    | I    |    |
+| 黑啤   | 6 小麦                  | 8 分钟     | 否  | 啤酒的3倍<br>深色橡木 | I'   |    |
+| 红酒     | 5 甜浆果            | 5 分钟       | 否  | 很长<br>任意       | I'   |    |
+| 蜜酒       | 6 甘蔗               | 3 分钟       | 否  | 4 年<br>橡木       | I'   |    |
+| 苹果蜜酒 | 6 甘蔗<br>苹果    | 与蜜酒相似 | 否  | 4 年<br>橡木     | II   | +  |
+| 苹果酒（Apple Cider） | 很多苹果            | 7/8 分钟     | 否  | 3 年<br>任意       | I'   |    |
+| 苹果酒（Apple Liquor） | 很多苹果          | 长           | 是 | 6 年<br>金合欢木 | II'  |    |
+| 威士忌   | 小麦                      | 每个小麦1分钟 | 是 | 很长<br>深色的木头 | III' |    |
+| 朗姆酒          | 很多甘蔗         | 短           | 是 | 长<br>橡木         | IIII | +  |
+| 伏特加                 | 1/6组土豆 | 长           | 是 | 否                     | III  | -  |
+| 蘑菇伏特加 | 土豆、蘑菇 | 很长     | 是 | 否                     | II' | +- |
+| 杜松子酒      | 9 小麦<br>一些蓝花<br>苹果 | 短 | 是 | 否                    | III  |    |
+| 龙舌兰酒  | 一些仙人掌          | 长           | 是 | 长<br>白桦木          | III  |    |
+| 苦艾酒 | 很多草           | 短          | 是 | 否                   | IIIII' | -  |
+| 绿色苦艾酒 | 很多草<br>另一种绿色的东西 | 适中 | 是 | 否             | IIIIII | +- |
+| 土豆汤 | 5 土豆<br>一些草 | 短          | 否  | 否                     |      | +  |
+| 咖啡   | 很多可可豆<br>2 桶牛奶 | 短 | 否 | 否                     |      | ++ |
+| 蛋酒      | 5 鸡蛋<br>少量糖<br>1 桶牛奶 | 短 | 否 | 短<br>任意       | I'   |    |
 
