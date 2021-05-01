@@ -1,16 +1,16 @@
-* Copy Brewery.jar into the plugins-folder
-* Optional: Set Permissions
-* Start the Server
-* Optional: Set Wakeup Points
-* **Important**: for other languages: replace the config.yml in your Brewery folder with the right config for your language!
+* 把Brewery.jar复制到服务端插件文件夹
+* （可选）设置权限
+* 启动服务器
+* （可选）设置醉酒后苏醒的位置
+* **重要**: 对于非英文用户，把配置文件中的config.yml替换成你的语言的config.yml文件
 
 ### Data.yml
 
-The data.yml contains all saved files of the Plugin and should not be deleted or edited.
+data.yml囊括了所有这个插件保存的信息，请不要修改或删除它们。
 
-On the first serverstart a errormessage should appear that no data.yml was found. That message can be ignored, as no data.yml exists and a new one will be created.
+初次启动服务器，你会看到“data.yml不存在”的错误。 你可以忽略这条信息，如果不存在这个文件，插件会自动新建。
 
-### Update
-Even on older Server versions, the newest compatible Brewery version should be used.
+### 更新
+尽管你的服务器核心版本不是最新的，你也应该使用最新版的Brewery插件。
 
-When updating the plugin, the config will automatically be updated too, so it contains all the new features. No settings will be lost. Updating the config is done in a sophisticated way.
+插件更新后，配置文件也会自动更新，包括新的特性。设置项不会丢失，配置文件的更新会自动完成。
