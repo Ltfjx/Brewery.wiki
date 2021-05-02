@@ -36,7 +36,7 @@
 | brewery.cmd.info | 查看自己的醉酒值 | _指令:_ `Info`
 | brewery.cmd.infoOther | 查看别人的醉酒值 | _指令:_ `Info [Player]`
 | brewery.cmd.player | 设置玩家参数 | _指令:_ `[Player] *`
-| brewery.cmd.wakeup | 设置，检查或移除苏醒点 | _指令: `Wakeup *`
+| brewery.cmd.wakeup | 设置，检查或移除苏醒点 | _指令_: `Wakeup *`
 | brewery.cmd.copy | 复制饮品 | _指令:_ `Copy`
 | brewery.cmd.delete | 删除饮品信息 | _指令:_ `Delete`
 | brewery.cmd.create | 用指令创建饮品 | _指令:_ `Create`
