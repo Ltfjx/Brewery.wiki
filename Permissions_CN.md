@@ -34,18 +34,18 @@
 | _Everything from brewery.mod_ |  |
 | brewery.cmd.seal | 使用指令打开密封桌 | _指令:_ `seal` |
 | brewery.cmd.info | 查看自己的醉酒值 | _指令:_ `Info`
-| brewery.cmd.infoOther | 查看别人的醉酒值 | 指令:_ `Info [Player]`
+| brewery.cmd.infoOther | 查看别人的醉酒值 | _指令:_ `Info [Player]`
 | brewery.cmd.player | 设置玩家参数 | _指令:_ `[Player] *`
-| brewery.cmd.wakeup | 设置，检查或移除苏醒点 | 指令: `Wakeup *`
+| brewery.cmd.wakeup | 设置，检查或移除苏醒点 | _指令: `Wakeup *`
 | brewery.cmd.copy | 复制饮品 | _指令:_ `Copy`
 | brewery.cmd.delete | 删除饮品信息 | _指令:_ `Delete`
-| brewery.cmd.create | 用指令创建饮品 | 指令:_ `Create`
+| brewery.cmd.create | 用指令创建饮品 | _指令:_ `Create`
 | brewery.cmd.drink | 模拟喝下饮品 | _指令:_ `Drink`
 | brewery.cmd.drinkOther | 在其他玩家身上模拟喝下饮品 | _指令:_ `Drink`
-| brewery.cmd.puke | 用指令模拟呕吐 | 指令:_ `Puke`
+| brewery.cmd.puke | 用指令模拟呕吐 | _指令:_ `Puke`
 | brewery.cmd.pukeOther | 在其他玩家身上模拟呕吐 | _指令:_ `Puke`
 | brewery.cmd.persist | 使饮品持久 | _指令:_ `Persist`
-| brewery.cmd.static | 锁定饮品 | 指令:_ `Static`
+| brewery.cmd.static | 锁定饮品 | _指令:_ `Static`
 | brewery.cmd.reload | 重载配置文件 | _指令:_ `Reload`
 |  |  |
 |  |  |
