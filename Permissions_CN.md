@@ -16,7 +16,7 @@
 | brewery.openbarrel.small | 允许打开小桶 |
 | brewery.openbarrel.big | 允许打开大桶 |
 | brewery.openbarrel.mc | 允许打开原版桶 |
-| brewery.cauldron.time | 用钟右击炼药锅查看当前发酵时间 |
+| brewery.cauldron.time | 用时钟右击炼药锅查看当前发酵时间 |
 | brewery.cauldron.insert | 在炼药锅中加入原料 |
 | brewery.cauldron.fill | 用玻璃瓶从炼药锅中取出饮品 |
 |  |  |
