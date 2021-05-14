@@ -50,9 +50,9 @@
 |  |  |
 |  |  |
 |  |  |
-| **brewery.*** | **给与全部权限，绕过配置文件** | |
+| **brewery.*** | **给予全部权限，绕过配置文件** | |
 | _Everything from brewery.user_ |  |
 | _Everything from brewery.mod_ |  |
 | _Everything from brewery.admin_ |  |
 | brewery.bypass.overdrink | 忽略配置文件，过度饮酒也不会被踢出
-| brewery.bypass.teleport | 武略配置文件，过度饮酒后进入游戏也不会被传送到位置地点
+| brewery.bypass.teleport | 忽略配置文件，过度饮酒后进入游戏也不会被传送到位置地点
