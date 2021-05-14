@@ -25,7 +25,7 @@
 | **brewery.mod** | **允许设置苏醒点，并在醉酒时也能登录游戏** | **_允许传送到苏醒点！_** |
 | _Everything from brewery.user_ |
 | brewery.cmd.wakeup | 设置，检查和移除苏醒点 | _指令:_ `Wakeup *`
-| brewery.bypass.logindeny | 总是能登录游戏，即便处于醉酒状态 |
+| brewery.bypass.logindeny | 总是能登录游戏，即使处于醉酒状态 |
 |  |  |
 |  |  |
 |  |  |
