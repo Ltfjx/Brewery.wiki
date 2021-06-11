@@ -33,22 +33,3 @@ config.yml中的配置项与自定义配方
 
 * [**权限**](权限)  
 插件的权限
-
-
-
-
-___
-* [**安装**](Installation_CN)  
-安装Brewery插件的步骤
-
-* [**基本玩法**](Usage_CN)  
-发酵、蒸馏、贮存、饮用的过程
-
-* [**合成配方**](Recipes_CN)  
-饮品的制作配方
-
-* [**配置文件**](Configuration_CN)  
-config.yml中的配置项与自定义配方
-
-* [**指令**](Commands_CN)  
-插件的指令
