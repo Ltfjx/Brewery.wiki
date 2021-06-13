@@ -9,31 +9,6 @@
 
 ***
 
-###  English:
-- **[Overview](Homepage)**
-- [Installation](Installation)
-- **[Usage](Usage)**
-- [Recipes](Recipes)
-- [Configuration](Configuration)
-- [Commands](Commands)
-- [Permissions](Permissions)
-
-
-***
-
-
-###  Deutsch:
-- **[Übersicht](Homepage_DE)**
-- [Installation](Installation_DE)
-- **[Benutzung](Usage_DE)**
-- [Rezepte](Recipes_DE)
-- [Konfiguration](Configuration_DE)
-- [Befehle](Commands_DE)
-- [Permissions](Permissions_DE)
-
-
-***
-
 
 ###  简体中文:
 - **[总览](Homepage_CN)**
